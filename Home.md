@@ -10,7 +10,7 @@ define(['pipAPI', 'https://github.com/tcobrie/belief_implicit/wiki/Home/_edit'],
 				height : 4 //Used to position the "Or" in the combined block.
 			}, 
 			stimulusMedia : [ //Stimuli content as PIP's media objects
-    		    {word : 'Meaningful.jpg'}, 
+    		    {word : 'Meaningful'}, 
     			{word : 'Convincing'}, 
     			{word : 'Plausible'}, 
     			{word : 'Believable'}, 
